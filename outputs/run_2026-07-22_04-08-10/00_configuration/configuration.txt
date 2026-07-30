@@ -1,0 +1,53 @@
+E91 PROTOCOL RUN CONFIGURATION
+======================================================================
+
+Number of photon pairs generated : 15000
+Random seed                      : 42
+Entangled state                  : |Psi-> singlet state = (|01> - |10>) / sqrt(2)
+
+Alice's possible analyser angles :
+  A1 = 0.0 deg
+  A2 = 45.0 deg
+  A3 = 90.0 deg
+
+Bob's possible analyser angles :
+  B1 = 45.0 deg
+  B2 = 90.0 deg
+  B3 = 135.0 deg
+
+Basis combinations used for the CHSH Bell test : [('A1', 'B1'), ('A1', 'B3'), ('A3', 'B1'), ('A3', 'B3')]
+Basis combinations used for key generation     : [('A2', 'B1'), ('A3', 'B2')]
+
+Channel noise probability (per pair) : 0.02
+Eavesdropper (Eve) probability       : 0.0
+
+QBER acceptance threshold  : 0.11 (11.00%)
+CHSH classical bound       : 2.0
+CHSH acceptance margin     : 0.05
+
+======================================================================
+WHY THESE PARAMETERS?
+======================================================================
+
+NUM_PAIRS is large (thousands) because roughly 4/9 of pairs are spent on
+the CHSH Bell test, roughly 2/9 become key material, and the remaining
+1/3 are discarded outright (see 04_classification). A statistically
+convincing Bell-inequality violation and a low-noise QBER estimate both
+need many samples, so a small NUM_PAIRS would make both measurements
+noisy and unreliable.
+
+RANDOM_SEED fixes every random choice in the simulation (basis choices,
+outcome sampling, noise, eavesdropping) so that this exact run can be
+reproduced by re-running the script with the same configuration.
+
+The three-angle scheme (0/45/90 degrees for Alice, 45/90/135 degrees for
+Bob) is the original scheme proposed by Artur Ekert in 1991. It is the
+smallest set of angles that simultaneously (a) contains two
+coinciding-angle pairs for perfect-anti-correlation key bits, and (b)
+contains four non-coinciding-angle pairs that reproduce the standard
+CHSH form of Bell's inequality.
+
+NOISE_PROBABILITY and EVE_PROBABILITY are both configurable so this
+simulator can demonstrate a clean run (both near 0), a realistically
+noisy channel, or an actively eavesdropped channel -- and show how each
+scenario shows up differently in the CHSH parameter S and the QBER.

@@ -1,0 +1,17 @@
+STAGE 09 -- FINAL KEY
+======================================================================
+
+The security check in stage 08 ACCEPTED this run: the CHSH parameter
+clearly violated the classical bound and the QBER stayed within the
+acceptance threshold. Alice's raw key (see 06_key_generation) is
+therefore trusted and published here as the final shared secret,
+3322 bits long.
+
+NOTE ON SCOPE: a production QKD system would still run explicit
+information-reconciliation (error correction) and privacy-amplification
+steps on this raw key before using it, to correct any residual bit
+errors and to remove any partial information an eavesdropper might
+statistically have gained. Those steps are outside the scope of this
+educational simulator, which focuses on the entanglement, Bell-test,
+and key-sifting stages that are unique to E91; here the accepted raw
+key is presented directly as the "final" key.

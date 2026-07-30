@@ -1,0 +1,54 @@
+E91 PROTOCOL RUN -- SUMMARY
+======================================================================
+Read this file first for a one-page overview of the run. Every numbered
+folder in this directory contains the full detail behind one line here.
+
+Generated Pairs
+15000
+    |
+    v
+CHSH Pairs
+6589
+    |
+    v
+Key Pairs
+3322
+    |
+    v
+Discarded
+5089
+    |
+    v
+Bell Parameter (S)
+2.735
+    |
+    v
+QBER
+1.96%
+    |
+    v
+Raw Key Length
+3322
+    |
+    v
+Final Key Length
+3322
+    |
+    v
+Decision
+ACCEPT
+
+======================================================================
+FOLDER GUIDE
+======================================================================
+00_configuration  - run parameters and why they were chosen
+01_entanglement   - what a Bell pair is and how pairs are distributed
+02_measurement    - raw, unfiltered detector outcomes for every pair
+03_basis_reveal   - the public announcement of bases only
+04_classification - sorting pairs into CHSH / Key / Discarded
+05_chsh           - expectation values, the CHSH equation, and S
+06_key_generation - Alice's and Bob's raw key bit strings
+07_qber           - bit-by-bit error comparison and QBER
+08_security       - the ACCEPT/ABORT decision and its reasoning
+09_final_key      - the final shared secret, or why none was produced
+plots/            - five summary figures for all of the above

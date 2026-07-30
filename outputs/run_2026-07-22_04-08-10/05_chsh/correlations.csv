@@ -1,0 +1,5 @@
+alice_basis,bob_basis,num_pairs,expectation_value
+A1,B1,1675,-0.7051
+A1,B3,1612,0.6774
+A3,B1,1677,-0.7007
+A3,B3,1625,-0.6517
