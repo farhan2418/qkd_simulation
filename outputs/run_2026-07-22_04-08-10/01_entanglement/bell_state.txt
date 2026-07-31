@@ -1,0 +1,46 @@
+STAGE 01 -- ENTANGLEMENT GENERATION
+======================================================================
+
+WHAT IS A BELL STATE?
+
+A Bell state is one of four maximally entangled two-particle quantum
+states. E91 uses the singlet state:
+
+    |Psi-> singlet state = (|01> - |10>) / sqrt(2)
+
+"Maximally entangled" means that neither particle has a well-defined
+individual state on its own -- only the pair, taken together, is fully
+described by quantum mechanics. If you measure one particle, its
+outcome is completely random (50/50), but that measurement instantly
+fixes the *statistics* of what a measurement on the other particle will
+show, no matter how far apart the two particles are.
+
+WHY MAXIMALLY ENTANGLED?
+
+Maximal entanglement gives the strongest possible correlations allowed
+by quantum mechanics -- strong enough to violate the CHSH form of
+Bell's inequality (S can reach 2*sqrt(2) ~= 2.828, compared to the
+classical limit of S <= 2). That gap is precisely what E91 uses to
+detect eavesdropping: any attempt to learn information about the
+photons from a third party necessarily weakens the entanglement,
+pulling S back down toward the classical region.
+
+WHAT DOES EACH PAIR REPRESENT?
+
+For every pair index i, a source (conceptually sitting between Alice
+and Bob) emits two photons in the joint singlet state. One photon of
+the pair travels to Alice, the other to Bob. Each pair is completely
+independent of every other pair.
+
+Pair 1
+
+  Bell State
+  |Psi-> singlet state = (|01> - |10>) / sqrt(2)
+    |
+    v
+  Photon A -> Alice
+  Photon B -> Bob
+
+...(this repeats identically, with fresh randomness, for all
+15000 generated pairs -- see generated_pairs.csv for the full
+list of pair IDs.)

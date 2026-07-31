@@ -1,0 +1,71 @@
+STAGE 04 -- CLASSIFICATION
+======================================================================
+
+This is the most important bookkeeping step in the whole protocol. Now
+that bases (but not outcomes) are public, Alice and Bob each locally
+sort every pair index into exactly one of three buckets, purely by
+looking at the basis names -- no new communication is needed for this
+step itself, because everyone already knows every pair's bases from
+stage 03.
+
+  * CHSH pairs: the basis combination is one of
+    [('A1', 'B1'), ('A1', 'B3'), ('A3', 'B1'), ('A3', 'B3')] -- the four "non-matching-angle" combinations
+    that are used only to test the CHSH Bell inequality (stage 05).
+
+  * Key pairs: the basis combination is one of
+    [('A2', 'B1'), ('A3', 'B2')] -- the two "matching-angle" combinations,
+    where the singlet state guarantees (near) perfect anti-correlation,
+    making them ideal secret-key material (stage 06).
+
+  * Discarded pairs: every other basis combination. These carry no
+    useful information for either purpose and are dropped.
+
+Examples:
+
+Pair 126
+
+  A1
+  B2
+    |
+    v
+  Discarded
+
+  Reason
+  Not used for Bell test
+  Not used for key generation
+
+Pair 176
+
+  A3
+  B3
+    |
+    v
+  Used for CHSH
+
+Pair 590
+
+  A3
+  B2
+    |
+    v
+  Used for Secret Key
+
+Totals for this run:
+
+Generated pairs
+15000
+    |
+    v
+CHSH
+6589
+    |
+    v
+Key
+3322
+    |
+    v
+Discarded
+5089
+
+Full listings are in chsh_pairs.csv, key_pairs.csv and
+discarded_pairs.csv.
