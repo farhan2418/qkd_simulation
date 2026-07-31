@@ -1,0 +1,32 @@
+STAGE 03 -- PUBLIC BASIS ANNOUNCEMENT
+======================================================================
+
+Over an authenticated (but not necessarily secret) public classical
+channel, Alice and Bob now announce, for every pair, WHICH analyser
+angle they used -- for example "A2" or "B3". They do NOT announce the
+outcome they measured (+1 or -1).
+
+WHY IS BASIS ANNOUNCEMENT PUBLIC?
+
+Announcing only the basis leaks no information about the actual secret
+bit values. An eavesdropper listening to this channel learns, at most,
+which of Alice's/Bob's three angles was used for each pair -- but that
+alone tells them nothing about whether the outcome was +1 or -1, and
+nothing about the resulting key bit. This is safe to make public
+precisely because of how measurement outcomes are used next
+(classification in stage 04) and how the key is extracted (stage 06):
+knowing the *basis* only lets you sort pairs into CHSH-test / key /
+discard groups, not read their content.
+
+WHY DO MEASUREMENT VALUES REMAIN SECRET?
+
+The actual +1/-1 outcomes are the raw material of both the security
+check (CHSH) and the secret key itself. If those were made public, an
+eavesdropper would immediately know the key bits (from the
+matching-basis pairs) or could fabricate consistent Bell-test data
+(compromising the eavesdropping check). So measurement OUTCOMES never
+appear on the public channel at any stage of this protocol -- only
+basis CHOICES do.
+
+announced_bases.csv lists the publicly revealed basis for all
+15000 pairs.
