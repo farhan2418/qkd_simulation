@@ -1,0 +1,15 @@
+STAGE 08 -- SECURITY DECISION
+======================================================================
+
+CHSH
+PASS   (S = 2.735, need S > 2.05)
+
+QBER
+PASS   (QBER = 1.96%, need <= 11.00%)
+    |
+    v
+Security
+ACCEPT
+
+Reasoning:
+- CHSH PASSED (S = 2.735 > 2.0) and QBER PASSED (1.96% <= 11.00%). Both signatures of eavesdropping/excess noise are absent, so the shared entanglement and the raw key are trusted.
