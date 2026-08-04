@@ -1,0 +1,46 @@
+STAGE 06 -- KEY GENERATION
+======================================================================
+
+Pairs used (first 12 of 1407 shown)
+
+4, 9, 14, 17, 19, 34, 35, 54, 62, 66, 89, 91 ...
+
+Alice
+
+1011110001010010001010101100000101111000101000100011111010100011...
+
+Bob
+
+1011110001010010011010101100000101111000101000100011111010100011...
+
+(Full keys are in alice_raw_key.txt and bob_raw_key.txt.)
+
+HOW WAS EACH BIT PRODUCED?
+
+Only pairs where Alice's and Bob's chosen angles coincided
+([('A2', 'B1'), ('A3', 'B2')]) reach this stage. For those pairs, the
+singlet state guarantees near-perfect anti-correlation: whenever Alice
+measures +1, Bob (absent noise/eavesdropping) measures -1, and vice
+versa. Alice maps her raw outcome directly to a bit (+1 -> 1, -1 -> 0);
+Bob maps his raw outcome to the OPPOSITE convention (-1 -> 1, +1 -> 0),
+so that in the ideal, noiseless case their bit strings come out
+identical -- that shared string is the raw key.
+
+WHY ONLY THIS BASIS COMBINATION CREATES THE KEY?
+
+Only equal analyser angles give E(theta,theta) = -cos(0) = -1, i.e.
+*perfect* anti-correlation. Any other angle difference gives a weaker,
+imperfect correlation that would make Alice's and Bob's bits agree only
+part of the time -- useless as a key, since Bob wouldn't reliably know
+which bits matched Alice's without extra communication that would also
+tip off an eavesdropper.
+
+WHY ARE BELL-TEST PAIRS NEVER USED AS KEY BITS?
+
+The CHSH pairs are, by construction, measured at *different* angles, so
+their outcomes are only partially correlated -- not usable as key
+material. More importantly, the CHSH pairs' outcomes are the very data
+whose *statistics* (not individual values) get used to compute S. Never
+mixing the two pools keeps the security test (CHSH) and the secret
+payload (the key) cleanly separated: the security check reveals nothing
+about the key, and the key never needs to be spent proving security.

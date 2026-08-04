@@ -1,0 +1,41 @@
+STAGE 02 -- RAW MEASUREMENT
+======================================================================
+
+For every entangled pair, Alice and Bob each independently and randomly
+pick one of their three analyser angles, and each measures the photon
+that arrived at their station. This stage records EVERYTHING the
+detectors produced -- no filtering, no comparison between Alice and Bob
+yet. This is exactly what the two labs' equipment logged.
+
+Example record (pair 42):
+
+  Pair 42
+
+  Alice Basis
+  A3 (90 deg)
+
+  Bob Basis
+  B3 (135 deg)
+
+  Alice Result
+  +1
+
+  Bob Result
+  -1
+
+  Noise
+  No
+
+  Eve
+  No
+
+The full table of all 10000 pairs is in measurements.csv.
+
+WHY NO FILTERING YET?
+
+At this point Alice and Bob have not communicated at all. Neither of
+them yet knows which angle the other one used. The measurement outcomes
+(+1/-1) are also being kept completely private -- they are never
+transmitted over any channel, public or private, at any point in the
+protocol. Only the *choice of basis* will be announced next, in stage
+03.

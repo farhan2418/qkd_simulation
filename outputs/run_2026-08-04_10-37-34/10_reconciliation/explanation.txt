@@ -1,0 +1,17 @@
+STAGE 10 -- WHY RECONCILIATION IS NEEDED
+======================================================================
+
+The raw key from stage 06 still contains errors (the QBER). To produce a
+usable secret key, Alice and Bob must find and fix these errors so their
+keys are identical. This process is called Information Reconciliation.
+
+This simulator uses Low-Density Parity-Check (LDPC) codes. Alice computes
+a short "syndrome" of her key using a public parity-check matrix and sends
+only this syndrome to Bob. Bob uses this syndrome, his own noisy key, and
+a belief propagation algorithm to find the most likely error pattern. He
+then flips those bits in his key to correct it.
+
+After correction, a public hash is used to verify that their keys now match.
+The syndrome and the verification hash both leak information to a potential
+eavesdropper. This total leakage, measured in bits, must be accounted for
+in the next stage, Privacy Amplification.

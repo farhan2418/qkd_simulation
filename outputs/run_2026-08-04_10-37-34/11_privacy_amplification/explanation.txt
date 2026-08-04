@@ -1,0 +1,16 @@
+STAGE 11 -- PRIVACY AMPLIFICATION
+======================================================================
+
+The reconciliation process was public, so an eavesdropper (Eve) learned
+the 1052-bit syndrome. Privacy Amplification is the process of distilling the
+reconciled key down to a shorter, but highly secure, final key that Eve
+has negligible information about.
+
+This is done using a universal hash function (here, a Toeplitz matrix
+generated from a public seed). The length of the final key is determined
+by the Leftover Hash Lemma, which subtracts the information leak from the
+reconciled key length, plus a security margin.
+
+Reconciled key length : 1376 bits
+Information leak      : 1052 bits
+Final secret key      : 257 bits

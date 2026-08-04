@@ -1,0 +1,47 @@
+STAGE 05 -- WHY THE CHSH TEST
+======================================================================
+
+WHAT DOES AN EXPECTATION VALUE MEAN?
+
+For a fixed pair of analyser angles (theta_a, theta_b), the expectation
+value E(theta_a, theta_b) is the average, over many pairs measured with
+those angles, of the product of Alice's and Bob's outcomes
+(each +1 or -1):
+
+    E(theta_a, theta_b) = average( alice_outcome * bob_outcome )
+
+E = +1 means always the same sign (perfectly correlated), E = -1 means
+always opposite sign (perfectly anti-correlated), and E = 0 means no
+correlation at all -- exactly what two independent, unentangled random
+coins would give.
+
+WHY ONLY THESE FOUR BASIS COMBINATIONS?
+
+(A1,B1), (A1,B3), (A3,B1) and (A3,B3) are the four combinations where
+Alice's and Bob's angles never coincide. This specific set of angles
+(0, 90 degrees for Alice; 45, 135 degrees for Bob, i.e. everything
+except the "key" angle pairs) is exactly the set that reproduces the
+classic CHSH form of Bell's inequality when combined with the
+alternating +/-/+/+ sign pattern above.
+
+HOW IS THE CHSH EQUATION FORMED?
+
+Adding and subtracting these four expectation values with the signs
+shown makes the terms interfere constructively for genuinely quantum
+correlations, and destructively (bounded by 2) for any theory where
+each photon secretly "carries" a predetermined answer for every
+possible angle (a local hidden variable model). This is the content of
+Bell's theorem, specialised to this experimental arrangement by Clauser,
+Horne, Shimony and Holt (hence "CHSH").
+
+WHY DOES S > 2 PROVE A BELL VIOLATION?
+
+No local hidden variable theory -- no theory where Alice's and Bob's
+particles carry pre-agreed, independent instruction sets -- can ever
+produce S greater than 2, regardless of how the instruction sets are
+chosen. Quantum mechanics predicts, and this simulation reproduces
+(given a low-noise, eavesdropper-free channel), a value close to
+2*sqrt(2) ~= 2.828. Observing S clearly above 2 is therefore direct
+evidence that the photon pairs were genuinely entangled and that no
+one has meaningfully disturbed them -- which is exactly the security
+guarantee E91 relies on.

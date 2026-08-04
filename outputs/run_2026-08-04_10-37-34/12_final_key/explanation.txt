@@ -1,0 +1,8 @@
+STAGE 12 -- FINAL KEY
+======================================================================
+
+The security check in stage 08 ACCEPTED this run: the CHSH parameter
+clearly violated the classical bound and the QBER stayed within the
+acceptance threshold. The raw key was successfully error-corrected
+(Stage 10) and distilled into the shorter, secure final key shown in
+final_key.txt (Stage 11).

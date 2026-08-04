@@ -1,0 +1,39 @@
+STAGE 07 -- WHY QBER MATTERS
+======================================================================
+
+WHAT DOES QBER MEASURE?
+
+The Quantum Bit Error Rate is simply the fraction of raw-key bit
+positions where Alice's and Bob's bits disagree, even though the
+protocol design (matching analyser angles, singlet anti-correlation)
+predicts they should always agree:
+
+    QBER = (mismatched bits) / (total bits) = 95 / 1407 = 7.77%
+
+WHY DOES A HIGH QBER SUGGEST NOISE OR EAVESDROPPING?
+
+In a perfect, isolated channel, matching-basis outcomes would be
+perfectly anti-correlated and QBER would be exactly 0. Two physical
+effects can push it above 0:
+
+  1. Channel noise: imperfect fibres, detectors, or free-space links
+     randomly flip some outcomes, independent of any eavesdropper.
+  2. Eavesdropping: by the no-cloning theorem, no eavesdropper can
+     measure an unknown quantum state and perfectly retransmit it. Any
+     intercept-resend attack (or more general attack) necessarily
+     introduces extra disturbance, which shows up as *additional*
+     mismatches beyond the baseline noise level.
+
+A low QBER close to the baseline noise level is consistent with a
+clean, unobserved channel. A QBER that jumps well above that baseline
+is the key operational signature E91 (and QKD protocols generally) use
+to flag that the channel may have been tampered with.
+
+WHAT THRESHOLD DOES THIS SIMULATION USE?
+
+QBER_THRESHOLD = 0.11 (11.00%). This mirrors the
+commonly cited security threshold used for BB84-style QKD protocols:
+above roughly 11%, standard error-correction and privacy-amplification
+procedures can no longer guarantee that an eavesdropper's information
+about the key can be squeezed down to a negligible amount, so the
+protocol aborts rather than risk using a compromised key.

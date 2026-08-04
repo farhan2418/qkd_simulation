@@ -1,0 +1,22 @@
+STAGE 05 -- CHSH CALCULATION
+======================================================================
+
+The CHSH combination used for the Ekert 0/45/90/135 degree scheme is:
+
+    S_raw = E(A1,B1) - E(A1,B3) + E(A3,B1) + E(A3,B3)
+
+Substituting the measured expectation values:
+
+    S_raw = (-0.608) - (0.538) + (-0.690) + (-0.630)
+    S_raw = -2.467
+
+Both the classical bound and the quantum mechanical bound apply to the
+*magnitude* of this sum (the sign is just a labelling artifact of which
+angle is called "0" and which term gets a plus vs a minus):
+
+    S = |S_raw| = 2.456
+
+Classical (local hidden variable) theories require:  S <= 2
+Quantum mechanical maximum (Tsirelson's bound):       S <= 2*sqrt(2) ~= 2.828
+
+Measured S = 2.456  ->  VIOLATES the classical bound (S > 2): consistent with genuine quantum entanglement.
